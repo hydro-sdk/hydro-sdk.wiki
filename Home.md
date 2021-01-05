@@ -1,0 +1,1 @@
+High level project goals: https://github.com/hydro-sdk/hydro-sdk/blob/master/goals.md
