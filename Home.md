@@ -15,4 +15,5 @@ High level project goals: https://github.com/hydro-sdk/hydro-sdk/blob/master/goa
 - Expand existing Waveform release management tooling to support managing dependencies from Cables in Dart packages.
 
 ## Reservoir
+https://github.com/hydro-sdk/hydro-sdk/wiki/Reservoir-Component-Registry
 - Build a service to serve, provide analytics and easy A/B testing of Hydro content.
