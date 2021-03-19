@@ -37,12 +37,17 @@ npx hydroc codepush --project=myProject.hydro.json --private-key=mypublishingkey
 Where `myProject.hydro.json` could be:
 ```json
 {
-   "project": "example-project",
-   "component": "counter-example",
-   "chunks": [
-       { 
-           "entryPoint": "ota/index.ts",
-       }
-   ]
+    "project": "example-project",
+    "components": [
+        {
+            "name": "counter-example",
+            "chunks": [
+                {
+                    "type": "mountable",
+                    "entryPoint": "ota/index.ts"
+                }
+            ]
+        }
+    ]
 }
 ```
